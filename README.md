@@ -93,7 +93,7 @@ Telegram User ID (get from @userinfobot)
 
 Step 1: Clone the Repository
 bash
-git clone https://github.com/yourusername/email-intelligence-bot.git
+git clone https://github.com/Devil-bgmi/GMAIL-OSINT.git
 cd email-intelligence-bot
 Step 2: Install Dependencies
 bash
@@ -481,7 +481,7 @@ Push to the branch (git push origin feature/AmazingFeature)
 Open a Pull Request
 
 📞 Support
-Telegram: @YourUsername
+Telegram: @the_BR_king
 
 Issues: GitHub Issues
 
